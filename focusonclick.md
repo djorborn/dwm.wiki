@@ -6,7 +6,7 @@ This patch makes it so the focus won't follow the mouse unless you click on that
 
 # Update
 This patched seemed to mess up my ability to resize and move floating windows so I am going back to my old way.
-
+Comment out this in `dwm.c`...
 ```c
 /* [EnterNotify] = enternotify, */
 ```
